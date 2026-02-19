@@ -1,0 +1,2 @@
+TARGET_CLASS,configuration_id,criterion,ctg_min_time_per_job,ctg_schedule,search_budget,p_object_pool,ctg_time_per_class,Size,Length,Total_Time,Random_Seed,BranchCoverage,BranchCoverageBitString
+org.opengenus.calculator.Calculator,default,BRANCH,1,BUDGET,45,0.3,2,7,17,9775,1770865864289,1.0,11111111111

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project>
+    <totalNumberOfTestableClasses>3</totalNumberOfTestableClasses>
+    <cut>
+        <fullNameOfTargetClass>org.opengenus.calculator.Helper</fullNameOfTargetClass>
+        <fullNameOfTestSuite>org.opengenus.calculator.Helper_ESTest</fullNameOfTestSuite>
+        <generation>
+            <id>0</id>
+            <failed>false</failed>
+            <modified>true</modified>
+            <timeBudgetInSeconds>197</timeBudgetInSeconds>
+            <memoryInMB>800</memoryInMB>
+            <std_err_CLIENT>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Helper\std_err_CLIENT.log</std_err_CLIENT>
+            <std_out_CLIENT>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Helper\std_out_CLIENT.log</std_out_CLIENT>
+            <std_err_MASTER>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Helper\std_err_MASTER.log</std_err_MASTER>
+            <std_out_MASTER>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Helper\std_out_MASTER.log</std_out_MASTER>
+            <suite>
+                <fullPathOfTestSuite>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\tests\org\opengenus\calculator\Helper_ESTest.java</fullPathOfTestSuite>
+                <numberOfTests>14</numberOfTests>
+                <totalNumberOfStatements>14</totalNumberOfStatements>
+                <totalEffortInSeconds>113</totalEffortInSeconds>
+                <coverage>
+                    <criterion>BranchCoverage</criterion>
+                    <coverageValue>0.95</coverageValue>
+                    <coverageBitString>11111111111111111111111111111111111111110111111111111011101111111</coverageBitString>
+                </coverage>
+            </suite>
+        </generation>
+    </cut>
+    <cut>
+        <fullNameOfTargetClass>org.opengenus.calculator.Main</fullNameOfTargetClass>
+        <fullNameOfTestSuite>org.opengenus.calculator.Main_ESTest</fullNameOfTestSuite>
+        <generation>
+            <id>0</id>
+            <failed>false</failed>
+            <modified>true</modified>
+            <timeBudgetInSeconds>81</timeBudgetInSeconds>
+            <memoryInMB>800</memoryInMB>
+            <std_err_CLIENT>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Main\std_err_CLIENT.log</std_err_CLIENT>
+            <std_out_CLIENT>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Main\std_out_CLIENT.log</std_out_CLIENT>
+            <std_err_MASTER>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Main\std_err_MASTER.log</std_err_MASTER>
+            <std_out_MASTER>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Main\std_out_MASTER.log</std_out_MASTER>
+            <suite>
+                <fullPathOfTestSuite>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\tests\org\opengenus\calculator\Main_ESTest.java</fullPathOfTestSuite>
+                <numberOfTests>7</numberOfTests>
+                <totalNumberOfStatements>17</totalNumberOfStatements>
+                <totalEffortInSeconds>12</totalEffortInSeconds>
+                <coverage>
+                    <criterion>BranchCoverage</criterion>
+                    <coverageValue>1.0</coverageValue>
+                    <coverageBitString>11111111111</coverageBitString>
+                </coverage>
+            </suite>
+        </generation>
+    </cut>
+    <cut>
+        <fullNameOfTargetClass>org.opengenus.calculator.Calculator</fullNameOfTargetClass>
+        <fullNameOfTestSuite>org.opengenus.calculator.Calculator_ESTest</fullNameOfTestSuite>
+        <generation>
+            <id>0</id>
+            <failed>false</failed>
+            <modified>true</modified>
+            <timeBudgetInSeconds>81</timeBudgetInSeconds>
+            <memoryInMB>800</memoryInMB>
+            <std_err_CLIENT>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Calculator\std_err_CLIENT.log</std_err_CLIENT>
+            <std_out_CLIENT>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Calculator\std_out_CLIENT.log</std_out_CLIENT>
+            <std_err_MASTER>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Calculator\std_err_MASTER.log</std_err_MASTER>
+            <std_out_MASTER>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\logs\org.opengenus.calculator.Calculator\std_out_MASTER.log</std_out_MASTER>
+            <suite>
+                <fullPathOfTestSuite>C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\tests\org\opengenus\calculator\Calculator_ESTest.java</fullPathOfTestSuite>
+                <numberOfTests>7</numberOfTests>
+                <totalNumberOfStatements>17</totalNumberOfStatements>
+                <totalEffortInSeconds>9</totalEffortInSeconds>
+                <coverage>
+                    <criterion>BranchCoverage</criterion>
+                    <coverageValue>1.0</coverageValue>
+                    <coverageBitString>11111111111</coverageBitString>
+                </coverage>
+            </suite>
+        </generation>
+    </cut>
+</Project>

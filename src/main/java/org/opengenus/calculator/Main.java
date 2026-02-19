@@ -1,6 +1,7 @@
+package org.opengenus.calculator;
 import java.util.*;
 
-public class calculator {
+public class Main {
     private static double prevResult = 0;
 
     /* main method is the entry point of the program.
@@ -24,7 +25,7 @@ public class calculator {
             if (input.charAt(0) == '+' || input.charAt(0) == '-' || input.charAt(0) == '*' || input.charAt(0) == '/') {
                 input = prevResult + input;
             }
-            prevResult = helper.evaluate(input);
+            prevResult = Helper.evaluate(input);
             System.out.println("Result: " + prevResult);
         }
         sc.close();

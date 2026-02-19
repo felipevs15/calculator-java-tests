@@ -1,6 +1,7 @@
+package org.opengenus.calculator;
 import java.util.Stack;
 
-public class helper {
+public class Helper {
     public static double evaluate(String input) {
         /*
          * evaluate method takes a string input and evaluates it as a mathematical

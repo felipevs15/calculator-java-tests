@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="pt"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Calculator.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">calculator</a> &gt; <a href="index.source.html" class="el_package">org.opengenus.calculator</a> &gt; <span class="el_source">Calculator.java</span></div><h1>Calculator.java</h1><pre class="source lang-java linenums">package org.opengenus.calculator;
+import java.util.*;
+
+<span class="nc" id="L4">public class Calculator {</span>
+<span class="fc" id="L5">    private static double prevResult = 0;</span>
+
+    /* main method is the entry point of the program.
+    It prompts the user to enter an expression and uses the evaluate method to evaluate it.
+    If the user enters &quot;q&quot;, the program will exit.
+    The program also has a prevResult variable that keeps track of the previous result, 
+    which can be used as an operand in the next expression. 
+    If the user enters an expression that starts with an operator, 
+    it is assumed that the user wants to use the previous result as the first operand and 
+    the input string is modified accordingly before being passed to the evaluate method
+    */ 
+    public static void main(String[] args) {
+<span class="fc" id="L17">        Scanner sc = new Scanner(System.in);</span>
+        while (true) {
+<span class="fc" id="L19">            System.out.println(&quot;Enter expression (or 'q' to exit): &quot;);</span>
+<span class="fc" id="L20">            String input = sc.nextLine();</span>
+<span class="fc bfc" id="L21" title="All 2 branches covered.">            if (input.equalsIgnoreCase(&quot;q&quot;)) {</span>
+<span class="fc" id="L22">                System.out.println(&quot;You have exited the calculator.\nBye.&quot;);</span>
+<span class="fc" id="L23">                break;</span>
+            }
+<span class="pc bpc" id="L25" title="3 of 8 branches missed.">            if (input.charAt(0) == '+' || input.charAt(0) == '-' || input.charAt(0) == '*' || input.charAt(0) == '/') {</span>
+<span class="fc" id="L26">                input = prevResult + input;</span>
+            }
+<span class="fc" id="L28">            prevResult = Helper.evaluate(input);</span>
+<span class="fc" id="L29">            System.out.println(&quot;Result: &quot; + prevResult);</span>
+<span class="fc" id="L30">        }</span>
+<span class="fc" id="L31">        sc.close();</span>
+<span class="fc" id="L32">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

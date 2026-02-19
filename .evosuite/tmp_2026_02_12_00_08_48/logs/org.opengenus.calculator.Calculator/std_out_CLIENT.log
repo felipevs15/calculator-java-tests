@@ -1,0 +1,40 @@
+* Starting client
+* Connecting to master process on port 2653
+* Analyzing classpath: 
+  - C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\target\test-classes
+  - C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\target\classes
+  - C:\Users\felip\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar
+  - C:\Users\felip\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar
+  - C:\Users\felip\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar
+  - C:\Users\felip\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar
+  - C:\Users\felip\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar
+  - C:\Users\felip\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar
+  - C:\Users\felip\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar
+  - C:\Users\felip\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar
+  - C:\Users\felip\.m2\repository\net\jodah\typetools\0.6.3\typetools-0.6.3.jar
+* Finished analyzing classpath
+* Generating tests for class org.opengenus.calculator.Calculator
+* Test criterion:
+  - Branch Coverage
+* Setting up search algorithm for whole suite generation
+[MASTER] 00:11:06.742 [pool-2-thread-1] WARN  TestSuiteSerialization - Cannot load tests because file does not exist: C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\evosuite-seeds\org.opengenus.calculator.Calculator.seed
+* Loaded 0 tests from C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\evosuite-seeds\org.opengenus.calculator.Calculator.seed
+* Total number of test goals: 11
+* Using seed 1770865865004
+* Starting evolution
+* Search finished after 3s and 63 generations, 17014 statements, best individual has fitness: 0.0
+* Writing sequences to pool
+* Minimizing test suite
+* Going to analyze the coverage criteria
+* Coverage analysis for criterion BRANCH
+* Coverage of criterion BRANCH: 100%
+* Total number of goals: 11
+* Number of covered goals: 11
+* Generated 7 tests with total length 17
+* Resulting test suite's coverage: 100%
+* Generating assertions
+* Resulting test suite's mutation score: 4%
+* Compiling and checking tests
+* Writing JUnit test case 'Calculator_ESTest' to C:\Users\felip\Desktop\UFJF\IA - ES\Projeto Atividade Prática\calculator-in-java\.evosuite\tmp_2026_02_12_00_08_48\tests
+* Done!
+
